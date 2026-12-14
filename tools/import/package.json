@@ -10,8 +10,8 @@
     "typecheck": "tsc --noEmit"
   },
   "dependencies": {
-    "@noble/ciphers": "^2.4.0",
-    "convex": "^1.46.0",
+    "@noble/ciphers": "^2.5.0",
+    "convex": "^1.51.2",
     "pg": "^8.23.1"
   },
   "devDependencies": {
